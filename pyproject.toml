@@ -1,0 +1,28 @@
+[project]
+name = "rag-qa"
+version = "0.1.0"
+description = "Local-first RAG QA app with Gradio and Chroma"
+requires-python = ">=3.10"
+dependencies = [
+  "chromadb>=0.5.0",
+  "gradio>=4.44.0",
+  "openai>=1.40.0",
+  "pypdf>=4.2.0",
+  "python-dotenv>=1.0.1",
+  "pyyaml>=6.0.2",
+  "requests>=2.32.0",
+  "sentence-transformers>=3.0.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["rag_qa*"]
+exclude = ["eval*", "tests*", "docs*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

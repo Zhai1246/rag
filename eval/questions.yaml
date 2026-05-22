@@ -1,0 +1,10 @@
+questions:
+  - question: "星河知识库支持哪些文件类型？"
+    expected_source: "sample.md"
+    expected_basis: "PDF、Markdown 和纯文本文件"
+  - question: "玉兰项目什么时候上线？"
+    expected_source: "sample.txt"
+    expected_basis: "2026 年 6 月"
+  - question: "文档里有没有提到财务预算？"
+    expected_source: null
+    expected_basis: "根据已导入文档无法确定"
